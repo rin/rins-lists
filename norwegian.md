@@ -1,4 +1,4 @@
-# My Favorite Norwegian words
+# My Favorite Norwegian Words and Expressions
 
 Collecting words is so much fun, they hardly take up any space at all.
 
@@ -12,3 +12,7 @@ Collecting words is so much fun, they hardly take up any space at all.
 - [hoppeslott](https://no.wiktionary.org/wiki/hoppeslott)
 - [boblejakke](https://no.wikipedia.org/wiki/Dunjakke)
 - [stakkars](https://no.wiktionary.org/wiki/stakkars)
+- [toppen av kransekaka](https://naob.no/ordbok/kransekake)
+- [dørstockmila](https://naob.no/ordbok/d%C3%B8rstokkmil)
+- [cowboystrekk](https://naob.no/ordbok/cowboystrekk)
+- [melkerute](https://naob.no/ordbok/melkerute)
